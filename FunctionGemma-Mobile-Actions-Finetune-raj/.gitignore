@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Model Checkpoints (too large for GitHub)
+*.bin
+*.safetensors
+output/
+checkpoints/
+mobile-actions-functiongemma/
+*.litertlm
+
+# Hugging Face Cache
+.cache/
+hub/
+
+# PyTorch
+*.pth
+*.pt
+
+# Logs
+*.log
+logs/
+wandb/
+tensorboard/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Credentials (IMPORTANT!)
+.env
+*.token
+hf_token.txt
+
+# Large Files (optional - uncomment if you want to exclude the dataset)
+# mobile-actions-training-data.jsonl
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+
